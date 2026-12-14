@@ -1,0 +1,9 @@
+torch>=2.7
+torchvision>=0.22
+diffusers==0.41.0
+accelerate>=1.8.1
+peft==0.21.3
+einops>=0.8
+av>=11
+soundfile>=0.12
+librosa>=0.10.2
