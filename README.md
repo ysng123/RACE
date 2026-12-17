@@ -54,3 +54,17 @@ The adapters bind to individual model instances. The shared core is independent 
 ## Acknowledgments
 
 This implementation builds on [SeaCache](https://github.com/jiwoogit/SeaCache), including its spectral refresh criterion, and the model implementations from [Diffusers](https://github.com/huggingface/diffusers), [FLUX](https://github.com/black-forest-labs/flux), [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo), [Wan2.1](https://github.com/Wan-Video/Wan2.1), and [MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3). Please follow the upstream code and model license terms.
+
+## Citation
+
+```bibtex
+@misc{he2026racerefreshanchoredcachediffusion,
+      title={RACE: Refresh-Anchored Cache for Diffusion Acceleration}, 
+      author={Yu He and Haoyang Tong and Fang Li and Lichen Ma and Luohang Liu and Jingling Fu and Zhen Chen and Jinbao Xue and Ke Zhang and Junshi Huang},
+      year={2026},
+      eprint={2612.21869},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.21869}, 
+}
+```
