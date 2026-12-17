@@ -1,10 +1,13 @@
-# RACE: Refresh-Anchored Cache for Diffusion Acceleration
+# [ICLR 2027] RACE: Refresh-Anchored Cache for Diffusion Acceleration
 
  [![Paper PDF](https://img.shields.io/badge/Paper-PDF-B31B1B)](https://arxiv.org/pdf/2612.21869)
  
 ![alt text](assets/framework.jpg)
 
 RACE accelerates diffusion inference through **State-Guided Velocity Extrapolation (SGVE)** and **Refresh-Anchored Integral Correction (RAIC)**. It is training-free and uses the original model weights. 
+
+## News
+- **[2026.12]** Our paper has been accepted to **ICLR 2027**! :tada::tada: 
 
 ## How it works
 
